@@ -1,5 +1,3 @@
-# **Welcome to the firaAirPro2025 Project 👋**
-
 Hey there! Thanks for stopping by.
 
 This project is all about programming a Tello drone to complete a set of autonomous tasks as part of the FIRA Iran Robotics Competition 2025.
