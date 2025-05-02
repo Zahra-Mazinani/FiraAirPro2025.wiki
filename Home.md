@@ -1,4 +1,4 @@
-**Welcome to the firaAirPro2025 Project 👋**
+# **Welcome to the firaAirPro2025 Project 👋**
 
 Hey there! Thanks for stopping by.
 
@@ -17,12 +17,12 @@ Each section has its own dedicated explanation and code walkthrough. Whether you
 Before diving into the code, here’s a list of key topics we’ll be covering throughout this project.
 Each section focuses on a specific part of the system — from basic drone connection to advanced control and image processing.
 
-# 📚Table of Contents
+## 📚Table of Contents
 
-## 🔗 Connecting to the Tello Drone
+### 🔗 Connecting to the Tello Drone
 Steps to establish a connection with the drone, required libraries, and initial communication testing.
 
-## 🎯Gate Detection – Image Processing
+### 🎯Gate Detection – Image Processing
 How we detect the gate using computer vision:
 
 - Image preprocessing
@@ -33,7 +33,7 @@ How we detect the gate using computer vision:
 
 - Estimating the gate’s relative position
 
-## 🎛️ PID Controller – Gate Alignment
+### 🎛️ PID Controller – Gate Alignment
 - Implementing a PID controller to align the drone with the gate:
 
 - What is PID
@@ -42,7 +42,7 @@ How we detect the gate using computer vision:
 
 - Examples of drone behavior using PID
 
-## 🛣️ Line Detection
+### 🛣️ Line Detection
 - Line detection strategy for path following:
 
 - Choosing the right color space
@@ -51,7 +51,7 @@ How we detect the gate using computer vision:
 
 - Calculating deviation angle
 
-## 🧭 Line Following Controller
+### 🧭 Line Following Controller
 The control logic behind following the detected line:
 
 - Using the deviation angle
