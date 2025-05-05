@@ -1,7 +1,7 @@
 # 🚀 Gate Navigation Module
 This module is responsible for navigating the Tello drone through rectangular gates using vision-based control. It leverages multithreading to independently handle camera processing and movement control.
 
-## 🧠 Structure Overview
+##1. 🧠 Structure Overview
 The navigation system consists of two main threads:
 
 1. Camera Thread (`stream_camera`):
@@ -12,7 +12,7 @@ Reads the latest error value and sends velocity commands to the drone for correc
 
 A shared variable ```latest_error``` is used for communication between the threads, protected by a thread lock (`error_lock`).
 
-## 📷 Gate Detection (Camera Thread)
+##2. 📷 Gate Detection (Camera Thread)
 ```sh
 def stream_camera():
     drone.streamon()
@@ -33,7 +33,7 @@ def stream_camera():
 
 Frames and masks are also visualized using OpenCV (`cv2.imshow`), and the drone will land if the `ESC` key is pressed.
 
-## 🎮 Navigation Control (Control Thread)
+##3. 🎮 Navigation Control (Control Thread)
 ```sh
 def control(error):
     error_x = error[0] * kp_resize
@@ -49,7 +49,7 @@ def control(error):
 * If the drone is well-aligned (error_x and error_y below a threshold), it flies forward and slightly upward to pass through the gate.
 
 
-## 🔄 Main Control Loop
+##4. 🔄 Main Control Loop
 ```sh
 def control_loop():
     while not stop_flag.is_set():
@@ -58,7 +58,7 @@ def control_loop():
                 control(latest_error)
 ```
 * Repeatedly checks for the most recent error and calls the control function.
-## 🧵 Thread Management
+##5. 🧵 Thread Management
 ```sh
 camera_thread = threading.Thread(target=stream_camera, daemon=True)
 control_thread = threading.Thread(target=control_loop, daemon=True)
@@ -68,7 +68,7 @@ control_thread.start()
 
 The main program waits for a keyboard interrupt or `ESC` key to initiate landing and safely terminate the drone connection.
 
-## 📌 Key Parameters (from config.py)
+##6. 📌 Key Parameters (from config.py)
 * `kp_resize`: Scaling factor for velocity commands based on error.
 
 * `threshold_x`, `threshold_y`: Thresholds for acceptable alignment before gate traversal begins.
