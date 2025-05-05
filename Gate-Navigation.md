@@ -73,7 +73,7 @@ The main program waits for a keyboard interrupt or `ESC` key to initiate landing
 
 * `threshold_x`, `threshold_y`: Thresholds for acceptable alignment before gate traversal begins.
 
-## 🛑 Safety & Termination
+## 7. 🛑 Safety & Termination
 * `stop_flag `is an event flag used for safely terminating both threads.
 
 * Drone lands automatically if `ESC` key is pressed or a KeyboardInterrupt occurs.
