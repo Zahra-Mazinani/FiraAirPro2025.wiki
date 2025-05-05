@@ -51,17 +51,6 @@ The largest detected component (ignoring the background) is assumed to be the ga
 Draws a bounding rectangle and a center point on the detected gate region.
 
 
-
-## 4. 🧪 Mask and Output
-The function returns:
-
-The position error between the gate and the image center.
-
-The binary mask (for debugging or visualization).
-
-The annotated frame.
-
-
 ### **📘 Reference:**
 
 [Color Thresholding in OpenCV](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html)
