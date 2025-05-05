@@ -52,7 +52,7 @@ Draws a bounding rectangle and a center point on the detected gate region.
 
 
 
-4. 🧪 Mask and Output
+## 4. 🧪 Mask and Output
 The function returns:
 
 The position error between the gate and the image center.
