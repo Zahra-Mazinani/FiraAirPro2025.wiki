@@ -3,14 +3,8 @@ This module focuses on the detection and localization of gates using classical i
 
 ## 1 . 🎯 Objective
 To detect a rectangular gate based on its color in the image and extract its position relative to the center of the frame. This information is essential for path planning and navigation tasks in autonomous drones or robots.
-2. 📦 Dependencies
-[OpenCV](https://opencv.org/) - for image processing.
 
-NumPy - for numerical operations.
-
-config.py - includes threshold values for color segmentation (e.g., gate_lower_val, gate_upper_val).
-
-## 3. 🖼️ Image Preprocessing
+## 2. 🖼️ Image Preprocessing
 ```sh
 def preprocess(frame):
     frame = cv2.resize(frame, (0, 0), fx=0.5, fy=0.5)
@@ -18,7 +12,7 @@ def preprocess(frame):
 ```
 The image is resized to reduce computational load, which helps improve real-time performance.
 
-## 4. 🎯 Gate Center Detection
+## 3. 🎯 Gate Center Detection
 ```sh
 def gate_center(frame):
     frame = cv2.cvtColor(frame, cv2.COLOR_BGR2LAB)
@@ -58,7 +52,7 @@ Draws a bounding rectangle and a center point on the detected gate region.
 
 
 
-5. 🧪 Mask and Output
+4. 🧪 Mask and Output
 The function returns:
 
 The position error between the gate and the image center.
