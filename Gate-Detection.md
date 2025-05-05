@@ -28,7 +28,7 @@ def gate_center(frame):
 
 **1. Color Space Conversion**
 
-Converts the image from BGR to LAB color space for better color segmentation under varying lighting conditions.
+Converts the image from `BGR `to `LAB `color space for better color segmentation under varying lighting conditions.
 
 **2. Color Segmentation**
 
@@ -36,11 +36,11 @@ Applies thresholding to isolate regions that fall within the predefined color ra
 
 **3. Noise Reduction**
 
-Applies morphological opening (cv2.morphologyEx) to eliminate small noise blobs.
+Applies morphological opening (`cv2.morphologyEx`) to eliminate small noise blobs.
 
 **4. Component Analysis**
 
-Uses cv2.connectedComponentsWithStats() to identify and analyze separate objects in the binary mask.
+Uses `cv2.connectedComponentsWithStats()` to identify and analyze separate objects in the binary mask.
 
 **5. Gate Localization**
 
