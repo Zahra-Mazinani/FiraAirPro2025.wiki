@@ -19,10 +19,10 @@ Each section focuses on a specific part of the system — from basic drone conne
 
 ## 📚Table of Contents
 
-### 🔗 Connecting to the Tello Drone
+### 1. 🔗 Connecting to the Tello Drone
 Steps to establish a connection with the drone, required libraries, and initial communication testing.
 
-### 🎯Gate Detection – Image Processing
+### 2. 🎯Gate Detection – Image Processing
 How we detect the gate using computer vision:
 
 - Image preprocessing
@@ -33,7 +33,7 @@ How we detect the gate using computer vision:
 
 - Estimating the gate’s relative position
 
-### 🎛️ PID Controller – Gate Alignment
+### 3. 🎛️ PID Controller – Gate Alignment
 - Implementing a PID controller to align the drone with the gate:
 
 - What is PID
@@ -42,7 +42,7 @@ How we detect the gate using computer vision:
 
 - Examples of drone behavior using PID
 
-### 🛣️ Line Detection
+### 4. 🛣️ Line Detection
 - Line detection strategy for path following:
 
 - Choosing the right color space
@@ -51,7 +51,7 @@ How we detect the gate using computer vision:
 
 - Calculating deviation angle
 
-### 🧭 Line Following Controller
+### 5. 🧭 Line Following Controller
 The control logic behind following the detected line:
 
 - Using the deviation angle
