@@ -50,7 +50,7 @@ Here are a few examples of how PID tuning affects the drone’s behavior:
 Implementing a PID controller for drone navigation allows precise control over its movements. By carefully tuning the PID parameters, we can ensure that the drone will align perfectly with the gate, adjusting its speed and direction based on real-time feedback.
 
 ---
-### 5. ⚠️ Tuning Tips
+### ⚠️ Tuning Tips
 
 - Start with **P** only; increase until you observe stable movement or oscillation.
 - Add **I** to minimize steady-state error and drift.
